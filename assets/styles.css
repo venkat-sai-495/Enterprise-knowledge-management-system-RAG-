@@ -1,0 +1,87 @@
+/* ==========================================================
+   KnowledgeHub AI
+   Enterprise Theme
+========================================================== */
+
+/* Main App */
+.stApp {
+    background-color: #0F172A;
+    color: #F8FAFC;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background: #111827;
+    border-right: 1px solid #334155;
+}
+
+/* Headers */
+h1, h2, h3 {
+    color: #F8FAFC;
+}
+
+/* Metric Cards */
+div[data-testid="metric-container"] {
+    background: #1E293B;
+    border: 1px solid #334155;
+    padding: 18px;
+    border-radius: 16px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.25);
+}
+
+/* Buttons */
+.stButton > button {
+    background: linear-gradient(90deg,#2563EB,#3B82F6);
+    color: white;
+    border-radius: 10px;
+    border: none;
+    height: 50px;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.stButton > button:hover {
+    transform: scale(1.02);
+    background: linear-gradient(90deg,#1D4ED8,#2563EB);
+}
+
+/* File Uploader */
+[data-testid="stFileUploader"] {
+    border:2px dashed #3B82F6;
+    border-radius:15px;
+    background:#1E293B;
+    padding:20px;
+}
+
+/* Chat */
+[data-testid="stChatMessage"]{
+    background:#1E293B;
+    border-radius:15px;
+    padding:15px;
+    margin-bottom:10px;
+}
+
+/* Expander */
+.streamlit-expanderHeader{
+    color:white;
+}
+
+/* Containers */
+div[data-testid="stVerticalBlock"]>div{
+    border-radius:15px;
+}
+
+/* Success */
+.stSuccess{
+    border-radius:12px;
+}
+
+/* Warning */
+.stWarning{
+    border-radius:12px;
+}
+
+/* Error */
+.stError{
+    border-radius:12px;
+}
